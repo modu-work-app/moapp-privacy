@@ -22,5 +22,22 @@
       "missionId": "attend",
       "hidden": true
     }
-  ]
+  ],
+  "quizAnswers": {
+    "date": "2026-12-26",
+    "items": [
+      { "appId": "shinhan", "missionId": "quiz", "answer": "과일 스매시" },
+      { "appId": "shinhan", "missionId": "solquiz", "answer": "마이클 로렌젠" },
+      { "appId": "shinhan", "missionId": "roulette", "answer": "오전 6시 ~ 오전 10시" },
+      { "appId": "solpay", "missionId": "ox", "answer": "오전 6시 ~ 오전 10시" },
+      { "appId": "kb", "missionId": "starquiz", "answer": "반려새" },
+      { "appId": "kakao", "missionId": "quiz", "answer": "OX X · 이모지 헬멧, 핀테크" },
+      { "appId": "bitbunny", "missionId": "quiz", "answer": "추후납부 · OX O" },
+      { "appId": "moneywalk", "missionId": "quiz", "answer": "X" },
+      { "appId": "cashslidestep", "missionId": "quiz", "answer": "레티놀" },
+      { "appId": "yafitmove", "missionId": "quiz", "answer": "건강 X · 영어 O" },
+      { "appId": "hpoint", "missionId": "quizwalk", "answer": "별별책상" },
+      { "appId": "naverpay", "missionId": "branddraw", "answer": "요기요·CGV·유니클로·모바일티머니", "label": "브랜드" }
+    ]
+  }
 }
