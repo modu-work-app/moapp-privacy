@@ -9,6 +9,13 @@
       "universal": "https://point.pay.naver.com/mission-detail?dataType=placement&rank=1&pageKey=benefit_group_pp&rankType=RANDOM_DAILY&sortCompletedAdToLast=true&mssCode=pp",
       "web": "https://point.pay.naver.com/mission-detail?dataType=placement&rank=1&pageKey=benefit_group_pp&rankType=RANDOM_DAILY&sortCompletedAdToLast=true&mssCode=pp",
       "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "ssg",
+      "missionId": "roulette",
+      "universal": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000020298&domainSiteNo=6005",
+      "web": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000020298&domainSiteNo=6005",
+      "lastVerifiedAt": "2026-12-26"
     }
   ]
 }
