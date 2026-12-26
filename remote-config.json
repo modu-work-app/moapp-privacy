@@ -28,6 +28,45 @@
       "appId": "oliveyoung",
       "missionId": "attend",
       "hidden": true
+    },
+    {
+      "appId": "toss",
+      "missionId": "lucky",
+      "iosScheme": [
+        "supertoss://benefit?redirect=servicetoss%3A%2F%2Flucky-lottery%2Fbridge-new%3Freferrer%3Done_link",
+        "supertoss://"
+      ],
+      "androidScheme": [
+        "supertoss://benefit?redirect=servicetoss%3A%2F%2Flucky-lottery%2Fbridge-new%3Freferrer%3Done_link",
+        "supertoss://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "toss",
+      "missionId": "steps",
+      "iosScheme": [
+        "supertoss://lab?url=https%3A%2F%2Ftoss.im%2Fpages%2Fpartner%2Fapi%2Fservice%2F1000%3FapiType%3DredirectToInvitation%26httpMessageType%3Dhtml%26name%3Dpedometer",
+        "supertoss://"
+      ],
+      "androidScheme": [
+        "supertoss://lab?url=https%3A%2F%2Ftoss.im%2Fpages%2Fpartner%2Fapi%2Fservice%2F1000%3FapiType%3DredirectToInvitation%26httpMessageType%3Dhtml%26name%3Dpedometer",
+        "supertoss://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "toss",
+      "missionId": "button",
+      "iosScheme": [
+        "supertoss://lab?url=https%3A%2F%2Ftoss.im%2Fpages%2Fpartner%2Fapi%2Fservice%2F1000%3FapiType%3DredirectToInvitation%26httpMessageType%3Dhtml%26name%3Dpedometer",
+        "supertoss://"
+      ],
+      "androidScheme": [
+        "supertoss://lab?url=https%3A%2F%2Ftoss.im%2Fpages%2Fpartner%2Fapi%2Fservice%2F1000%3FapiType%3DredirectToInvitation%26httpMessageType%3Dhtml%26name%3Dpedometer",
+        "supertoss://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
     }
   ],
   "quizAnswers": {
