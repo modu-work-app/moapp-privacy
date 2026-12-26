@@ -1,6 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25",
-  "lastVerifiedAt": "2026-12-25",
-  "overrides": []
+  "updatedAt": "2026-12-26",
+  "lastVerifiedAt": "2026-12-26",
+  "overrides": [
+    {
+      "appId": "naverpay",
+      "missionId": "click",
+      "universal": "https://point.pay.naver.com/mission-detail?dataType=placement&rank=1&pageKey=benefit_group_pp&rankType=RANDOM_DAILY&sortCompletedAdToLast=true&mssCode=pp",
+      "web": "https://point.pay.naver.com/mission-detail?dataType=placement&rank=1&pageKey=benefit_group_pp&rankType=RANDOM_DAILY&sortCompletedAdToLast=true&mssCode=pp",
+      "lastVerifiedAt": "2026-12-26"
+    }
+  ]
 }
