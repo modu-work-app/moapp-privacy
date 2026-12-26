@@ -1,14 +1,36 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
-  "lastVerifiedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
+  "lastVerifiedAt": "2026-12-27",
   "overrides": [
     {
       "appId": "naverpay",
       "missionId": "click",
       "universal": "https://point.pay.naver.com/mission-detail?dataType=placement&rank=1&pageKey=benefit_group_pp&rankType=RANDOM_DAILY&sortCompletedAdToLast=true&mssCode=pp",
       "web": "https://point.pay.naver.com/mission-detail?dataType=placement&rank=1&pageKey=benefit_group_pp&rankType=RANDOM_DAILY&sortCompletedAdToLast=true&mssCode=pp",
-      "lastVerifiedAt": "2026-12-26"
+      "androidScheme": [
+        "naverpayapp://showservicemenu?menuName=benefit",
+        "naverpayapp://"
+      ],
+      "lastVerifiedAt": "2026-12-27"
+    },
+    {
+      "appId": "naverpay",
+      "missionId": "branddraw",
+      "androidScheme": [
+        "naverpayapp://showservicemenu?menuName=benefit",
+        "naverpayapp://"
+      ],
+      "lastVerifiedAt": "2026-12-27"
+    },
+    {
+      "appId": "naverpay",
+      "missionId": "paypet",
+      "androidScheme": [
+        "naverpayapp://showservicemenu?menuName=benefit",
+        "naverpayapp://"
+      ],
+      "lastVerifiedAt": "2026-12-27"
     },
     {
       "appId": "ssg",
