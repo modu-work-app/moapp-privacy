@@ -330,13 +330,19 @@
       "missionId": "solquiz",
       "iosScheme": [
         "shinhansol://CO0101S0010F01",
-        "supersol://CO0101S0010F01"
+        "shinhansol://"
       ],
       "androidScheme": [
         "shinhansol://CO0101S0010F01",
-        "supersol://CO0101S0010F01"
+        "shinhansol://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-27"
+    },
+    {
+      "appId": "shinhan",
+      "missionId": "roulette",
+      "notice": "신한 슈퍼SOL 앱 > 혜택 > 포인트 룰렛 — 매일 룰렛을 돌려 마이신한포인트를 받아요.",
+      "lastVerifiedAt": "2026-12-27"
     },
     {
       "appId": "solpay",
