@@ -18,6 +18,13 @@
       "lastVerifiedAt": "2026-12-26"
     },
     {
+      "appId": "kbsec",
+      "missionId": "stockview",
+      "universal": "https://welcomemable.kbsec.com/?section=sec-h-1",
+      "web": "https://welcomemable.kbsec.com/?section=sec-h-1",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
       "appId": "oliveyoung",
       "missionId": "attend",
       "hidden": true
