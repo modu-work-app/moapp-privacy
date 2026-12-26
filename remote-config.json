@@ -22,6 +22,10 @@
       "missionId": "stockview",
       "universal": "https://welcomemable.kbsec.com/?section=sec-h-1",
       "web": "https://welcomemable.kbsec.com/?section=sec-h-1",
+      "androidScheme": [
+        "kbma://loadmable?id=9235",
+        "kbma://"
+      ],
       "lastVerifiedAt": "2026-12-26"
     },
     {
@@ -105,6 +109,280 @@
         "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
         "kbbank://"
       ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kakao",
+      "missionId": "quiz",
+      "iosScheme": [
+        "kakaobank://kai?type=load&url=https%3A%2F%2Fm.kakaobankcontent.com%2Fservices%2Fquiz%2Fox&cani_pid=EVKOX1",
+        "kakaobank://"
+      ],
+      "androidScheme": [
+        "kakaobank://kai?type=load&url=https%3A%2F%2Fm.kakaobankcontent.com%2Fservices%2Fquiz%2Fox&cani_pid=EVKOX1",
+        "kakaobank://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kakao",
+      "missionId": "bank",
+      "iosScheme": [
+        "kakaobank://benefit?type=detail&bnf_id=469",
+        "kakaobank://"
+      ],
+      "androidScheme": [
+        "kakaobank://benefit?type=detail&bnf_id=469",
+        "kakaobank://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "monimo",
+      "missionId": "shop",
+      "iosScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fbenefit%2Fmission%2FPGIFPMCBenefitMissionStoreMain001",
+        "monimoapp://"
+      ],
+      "androidScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fbenefit%2Fmission%2FPGIFPMCBenefitMissionStoreMain001",
+        "monimoapp://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "monimo",
+      "missionId": "wake",
+      "iosScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://"
+      ],
+      "androidScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "monimo",
+      "missionId": "walk",
+      "iosScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://"
+      ],
+      "androidScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "monimo",
+      "missionId": "english",
+      "iosScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://"
+      ],
+      "androidScheme": [
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kiwoom",
+      "missionId": "attend",
+      "androidScheme": [
+        "heromts://heromtshost?menu=4950&code=&from=",
+        "heromts://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "bithumb",
+      "missionId": "attend",
+      "androidScheme": [
+        "bithumbaf://redirect?deep_link_value=%2Freact%2Fbenefit",
+        "bithumb://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "bithumb",
+      "missionId": "roulette",
+      "androidScheme": [
+        "bithumbaf://redirect?deep_link_value=%2Freact%2Fbenefit",
+        "bithumb://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "nhallone",
+      "missionId": "roulette",
+      "androidScheme": [
+        "nhallone:///servlet/ABCUP1804R.view?WEB=Y&SRV_ID=ABCUP1804R&event_no=5149&gatewayGbn=Y&isNativeLoading=Y",
+        "nhallone://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "nhallone",
+      "missionId": "quiz",
+      "androidScheme": [
+        "nhallone:///servlet/ABCUP1804R.view?WEB=Y&SRV_ID=ABCUP1804R&event_no=5149&gatewayGbn=Y&isNativeLoading=Y",
+        "nhallone://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "nhmembers",
+      "missionId": "attend",
+      "androidScheme": [
+        "app.to.nhmembers://?LOAD_URL=%2Fnhmem%2Fmaa%2FmaaShowEvtList.snh",
+        "app.to.nhmembers://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "nhmembers",
+      "missionId": "roulette",
+      "androidScheme": [
+        "app.to.nhmembers://?LOAD_URL=%2Fnhmem%2Fmaa%2FmaaShowEvtList.snh",
+        "app.to.nhmembers://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kurly",
+      "missionId": "attend",
+      "androidScheme": [
+        "kurly://mission/home"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kurly",
+      "missionId": "daily",
+      "androidScheme": [
+        "kurly://mission/home"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kurly",
+      "missionId": "beauty",
+      "androidScheme": [
+        "kurly://mission/home"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "zigzag",
+      "missionId": "attend",
+      "androidScheme": [
+        "zigzag://open/simple_browser?url=https%3A%2F%2Fstore.zigzag.kr%2F",
+        "zigzag://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "zigzag",
+      "missionId": "roulette",
+      "androidScheme": [
+        "zigzag://open/simple_browser?url=https%3A%2F%2Fstore.zigzag.kr%2F",
+        "zigzag://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "zigzag",
+      "missionId": "reward",
+      "androidScheme": [
+        "zigzag://open/simple_browser?url=https%3A%2F%2Fstore.zigzag.kr%2F",
+        "zigzag://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "shinhan",
+      "missionId": "solquiz",
+      "iosScheme": [
+        "shinhansol://CO0101S0010F01",
+        "supersol://CO0101S0010F01"
+      ],
+      "androidScheme": [
+        "shinhansol://CO0101S0010F01",
+        "supersol://CO0101S0010F01"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "solpay",
+      "missionId": "ox",
+      "universal": "https://sol.pay.shinhancard.com/universalLink/link.jsp?schema=shinhan-sr-ansimclick://pay?srCode=",
+      "universalVerified": true,
+      "androidScheme": [
+        "shinhan-sr-ansimclick://pay?srCode=",
+        "shinhan-sr-ansimclick://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "solpay",
+      "missionId": "attend",
+      "universal": "https://sol.pay.shinhancard.com/universalLink/link.jsp?schema=shinhan-sr-ansimclick://pay?srCode=",
+      "universalVerified": true,
+      "androidScheme": [
+        "shinhan-sr-ansimclick://pay?srCode=",
+        "shinhan-sr-ansimclick://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "solpay",
+      "missionId": "plus",
+      "universal": "https://sol.pay.shinhancard.com/universalLink/link.jsp?schema=shinhan-sr-ansimclick://pay?srCode=",
+      "universalVerified": true,
+      "androidScheme": [
+        "shinhan-sr-ansimclick://pay?srCode=",
+        "shinhan-sr-ansimclick://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kbank",
+      "missionId": "tree",
+      "universalVerified": false,
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kbank",
+      "missionId": "walk",
+      "universalVerified": false,
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "bunjang",
+      "missionId": "attend",
+      "universalVerified": true,
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "bunjang",
+      "missionId": "roulette",
+      "universalVerified": true,
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "bunjang",
+      "missionId": "lotto",
+      "universalVerified": true,
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "tiktok",
+      "missionId": "cashwalk",
+      "web": "https://cashwalk.com/",
       "lastVerifiedAt": "2026-12-26"
     }
   ],
