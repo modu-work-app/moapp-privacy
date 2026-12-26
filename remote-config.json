@@ -12,7 +12,8 @@
         "naverpayapp://showservicemenu?menuName=benefit",
         "naverpayapp://"
       ],
-      "lastVerifiedAt": "2026-12-27"
+      "lastVerifiedAt": "2026-12-27",
+      "notice": "네이버페이 앱 혜택 탭으로 열려요 — 거기서 클릭적립을 찾아 눌러주세요. 오늘의 클릭적립 광고를 누르면 포인트가 적립돼요."
     },
     {
       "appId": "naverpay",
@@ -21,7 +22,8 @@
         "naverpayapp://showservicemenu?menuName=benefit",
         "naverpayapp://"
       ],
-      "lastVerifiedAt": "2026-12-27"
+      "lastVerifiedAt": "2026-12-27",
+      "notice": "네이버페이 앱 혜택 탭으로 열려요 — 거기서 브랜드뽑기를 찾아 눌러주세요. 매일 오후 2시(14:00)에 열리고 브랜드를 골라 응모해요."
     },
     {
       "appId": "naverpay",
@@ -30,7 +32,8 @@
         "naverpayapp://showservicemenu?menuName=benefit",
         "naverpayapp://"
       ],
-      "lastVerifiedAt": "2026-12-27"
+      "lastVerifiedAt": "2026-12-27",
+      "notice": "네이버페이 앱 혜택 탭으로 열려요 — 거기서 럭키볼 뽑기를 찾아 눌러주세요. 매일 낮 12시에 기본 럭키볼이 지급돼요."
     },
     {
       "appId": "ssg",
