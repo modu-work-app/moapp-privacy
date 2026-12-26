@@ -97,41 +97,38 @@
     {
       "appId": "kb",
       "missionId": "allowance",
+      "universalVerified": null,
       "iosScheme": [
-        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
         "kbbank://"
       ],
       "androidScheme": [
-        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
         "kbbank://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-27"
     },
     {
       "appId": "kb",
       "missionId": "walk",
+      "universalVerified": null,
       "iosScheme": [
-        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
         "kbbank://"
       ],
       "androidScheme": [
-        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
         "kbbank://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-27"
     },
     {
       "appId": "kb",
       "missionId": "starquiz",
+      "universalVerified": null,
       "iosScheme": [
-        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
         "kbbank://"
       ],
       "androidScheme": [
-        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
         "kbbank://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-27"
     },
     {
       "appId": "kakao",
