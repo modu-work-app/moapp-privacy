@@ -4,6 +4,22 @@
   "lastVerifiedAt": "2026-12-27",
   "overrides": [
     {
+      "appId": "hana",
+      "missionId": "roulette",
+      "universal": "https://oqf.hanabank.com/oqf/oneqfirst.jsp?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
+      "universalVerified": true,
+      "web": "https://oqf.hanabank.com/oqf/oneqfirst.jsp?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
+      "iosScheme": [
+        "hanabank-oqf://open?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
+        "hanabank-oqf://"
+      ],
+      "androidScheme": [
+        "hanabank-oqf://open?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
+        "hanabank-oqf://"
+      ],
+      "lastVerifiedAt": "2026-12-27"
+    },
+    {
       "appId": "naverpay",
       "missionId": "click",
       "universal": "https://point.pay.naver.com/mission-detail?dataType=placement&rank=1&pageKey=benefit_group_pp&rankType=RANDOM_DAILY&sortCompletedAdToLast=true&mssCode=pp",
