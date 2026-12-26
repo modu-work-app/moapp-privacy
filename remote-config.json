@@ -67,6 +67,45 @@
         "supertoss://"
       ],
       "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kb",
+      "missionId": "allowance",
+      "iosScheme": [
+        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
+        "kbbank://"
+      ],
+      "androidScheme": [
+        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
+        "kbbank://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kb",
+      "missionId": "walk",
+      "iosScheme": [
+        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
+        "kbbank://"
+      ],
+      "androidScheme": [
+        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
+        "kbbank://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "appId": "kb",
+      "missionId": "starquiz",
+      "iosScheme": [
+        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
+        "kbbank://"
+      ],
+      "androidScheme": [
+        "kbbank://call?cmd=move_to&id=web&url=/mquics?page=D016648",
+        "kbbank://"
+      ],
+      "lastVerifiedAt": "2026-12-26"
     }
   ],
   "quizAnswers": {
