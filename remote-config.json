@@ -436,6 +436,7 @@
       { "appId": "shinhan", "missionId": "quiz", "answer": "신용카드 가입" },
       { "appId": "shinhan", "missionId": "solquiz", "answer": "양의지" },
       { "appId": "shinhan", "missionId": "roulette", "answer": "오픈뱅킹" },
+      { "appId": "shinhan", "missionId": "quizpang", "answer": "오픈뱅킹" },
       { "appId": "solpay", "missionId": "ox", "answer": "오픈뱅킹" },
       { "appId": "kb", "missionId": "starquiz", "answer": "확증편향" },
       { "appId": "kakao", "missionId": "quiz", "answer": "OX O · 이모지 꽃등심" },
