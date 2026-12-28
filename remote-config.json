@@ -437,7 +437,8 @@
       { "appId": "kakao", "missionId": "quiz", "answer": "OX X · 이모지 플랫폼" },
       { "appId": "bitbunny", "missionId": "quiz", "answer": "기펜재 · OX O" },
       { "appId": "moneywalk", "missionId": "quiz", "answer": "O" },
-      { "appId": "hpoint", "missionId": "quizwalk", "answer": "18,000원" }
+      { "appId": "hpoint", "missionId": "quizwalk", "answer": "18,000원" },
+      { "appId": "cashslidestep", "missionId": "quiz", "answer": "여행" }
     ]
   }
 }
