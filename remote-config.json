@@ -10,8 +10,12 @@
       "universal": null,
       "web": null,
       "universalVerified": false,
-      "iosScheme": ["hanabank-oqf://"],
-      "androidScheme": ["hanabank-oqf://"],
+      "iosScheme": [
+        "hanabank-oqf://"
+      ],
+      "androidScheme": [
+        "hanabank-oqf://"
+      ],
       "lastVerifiedAt": "2026-12-28"
     },
     {
@@ -99,14 +103,15 @@
       "appId": "toss",
       "missionId": "button",
       "iosScheme": [
-        "supertoss://lab?url=https%3A%2F%2Ftoss.im%2Fpages%2Fpartner%2Fapi%2Fservice%2F1000%3FapiType%3DredirectToInvitation%26httpMessageType%3Dhtml%26name%3Dpedometer",
         "supertoss://"
       ],
       "androidScheme": [
-        "supertoss://lab?url=https%3A%2F%2Ftoss.im%2Fpages%2Fpartner%2Fapi%2Fservice%2F1000%3FapiType%3DredirectToInvitation%26httpMessageType%3Dhtml%26name%3Dpedometer",
         "supertoss://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-28",
+      "universal": null,
+      "web": null,
+      "universalVerified": null
     },
     {
       "appId": "kb",
@@ -187,40 +192,40 @@
       "appId": "monimo",
       "missionId": "wake",
       "iosScheme": [
-        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMPJellyMainMidApplyWakeup001",
         "monimoapp://"
       ],
       "androidScheme": [
-        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMPJellyMainMidApplyWakeup001",
         "monimoapp://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "appId": "monimo",
       "missionId": "walk",
       "iosScheme": [
-        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMPJellyMainMidApplyWalk001",
         "monimoapp://"
       ],
       "androidScheme": [
-        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMPJellyMainMidApplyWalk001",
         "monimoapp://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "appId": "monimo",
       "missionId": "english",
       "iosScheme": [
-        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMPJellyMainMidStudyEnglish001",
         "monimoapp://"
       ],
       "androidScheme": [
-        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMCJellyMainIndex001",
+        "monimoapp://adbrix?GNB=3000&url=https%3A%2F%2Fm.monimo.com%2Fmonimo%2Fjelly%2Fmain%2FPGIFPMPJellyMainMidStudyEnglish001",
         "monimoapp://"
       ],
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "appId": "kiwoom",
@@ -261,11 +266,11 @@
     {
       "appId": "nhallone",
       "missionId": "quiz",
-      "androidScheme": [
-        "nhallone:///servlet/ABCUP1804R.view?WEB=Y&SRV_ID=ABCUP1804R&event_no=5149&gatewayGbn=Y&isNativeLoading=Y",
-        "nhallone://"
-      ],
-      "lastVerifiedAt": "2026-12-26"
+      "androidScheme": null,
+      "lastVerifiedAt": "2026-12-28",
+      "universal": null,
+      "universalVerified": null,
+      "web": null
     },
     {
       "appId": "nhmembers",
@@ -417,29 +422,72 @@
       "missionId": "lotto",
       "universalVerified": true,
       "lastVerifiedAt": "2026-12-26"
-    },
-    {
-      "appId": "tiktok",
-      "missionId": "cashwalk",
-      "web": "https://cashwalk.com/",
-      "lastVerifiedAt": "2026-12-26"
     }
   ],
   "quizAnswers": {
     "date": "2026-12-28",
     "items": [
-      { "appId": "shinhan", "missionId": "quiz", "answer": "결제금액의 1% 포인트 적립" },
-      { "appId": "shinhan", "missionId": "solquiz", "answer": "닛폰햄 파이터스" },
-      { "appId": "shinhan", "missionId": "roulette", "answer": "2만P" },
-      { "appId": "shinhan", "missionId": "quizpang", "answer": "2만P" },
-      { "appId": "solpay", "missionId": "ox", "answer": "2만P" },
-      { "appId": "kb", "missionId": "starquiz", "answer": "휴머노이드" },
-      { "appId": "kakao", "missionId": "quiz", "answer": "OX X · 이모지 플랫폼" },
-      { "appId": "bitbunny", "missionId": "quiz", "answer": "기펜재 · OX O" },
-      { "appId": "moneywalk", "missionId": "quiz", "answer": "O" },
-      { "appId": "hpoint", "missionId": "quizwalk", "answer": "18,000원" },
-      { "appId": "cashslidestep", "missionId": "quiz", "answer": "여행" },
-      { "appId": "naverpay", "missionId": "branddraw", "answer": "CGV·유니클로·알리익스프레스·리디", "label": "브랜드" }
+      {
+        "appId": "shinhan",
+        "missionId": "quiz",
+        "answer": "결제금액의 1% 포인트 적립"
+      },
+      {
+        "appId": "shinhan",
+        "missionId": "solquiz",
+        "answer": "닛폰햄 파이터스"
+      },
+      {
+        "appId": "shinhan",
+        "missionId": "roulette",
+        "answer": "2만P"
+      },
+      {
+        "appId": "shinhan",
+        "missionId": "quizpang",
+        "answer": "2만P"
+      },
+      {
+        "appId": "solpay",
+        "missionId": "ox",
+        "answer": "2만P"
+      },
+      {
+        "appId": "kb",
+        "missionId": "starquiz",
+        "answer": "휴머노이드"
+      },
+      {
+        "appId": "kakao",
+        "missionId": "quiz",
+        "answer": "OX X · 이모지 플랫폼"
+      },
+      {
+        "appId": "bitbunny",
+        "missionId": "quiz",
+        "answer": "기펜재 · OX O"
+      },
+      {
+        "appId": "moneywalk",
+        "missionId": "quiz",
+        "answer": "O"
+      },
+      {
+        "appId": "hpoint",
+        "missionId": "quizwalk",
+        "answer": "18,000원"
+      },
+      {
+        "appId": "cashslidestep",
+        "missionId": "quiz",
+        "answer": "여행"
+      },
+      {
+        "appId": "naverpay",
+        "missionId": "branddraw",
+        "answer": "CGV·유니클로·알리익스프레스·리디",
+        "label": "브랜드"
+      }
     ]
   }
 }
