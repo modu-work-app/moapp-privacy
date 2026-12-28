@@ -6,18 +6,12 @@
     {
       "appId": "hana",
       "missionId": "roulette",
-      "universal": "https://oqf.hanabank.com/oqf/oneqfirst.jsp?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
-      "universalVerified": true,
-      "web": "https://oqf.hanabank.com/oqf/oneqfirst.jsp?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
-      "iosScheme": [
-        "hanabank-oqf://open?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
-        "hanabank-oqf://"
-      ],
-      "androidScheme": [
-        "hanabank-oqf://open?screenId=LFNB0102003003&evntId=10300175&query=%7B%22evntId%22%3A%2210300175%22%7D",
-        "hanabank-oqf://"
-      ],
-      "lastVerifiedAt": "2026-12-27"
+      "universal": null,
+      "web": null,
+      "universalVerified": false,
+      "iosScheme": ["hanabank-oqf://"],
+      "androidScheme": ["hanabank-oqf://"],
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "appId": "naverpay",
