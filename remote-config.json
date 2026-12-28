@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27",
-  "lastVerifiedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
+  "lastVerifiedAt": "2026-12-28",
   "overrides": [
     {
       "appId": "hana",
@@ -431,19 +431,18 @@
     }
   ],
   "quizAnswers": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "items": [
-      { "appId": "shinhan", "missionId": "quiz", "answer": "신용카드 가입" },
-      { "appId": "shinhan", "missionId": "solquiz", "answer": "양의지" },
-      { "appId": "shinhan", "missionId": "roulette", "answer": "오픈뱅킹" },
-      { "appId": "shinhan", "missionId": "quizpang", "answer": "오픈뱅킹" },
-      { "appId": "solpay", "missionId": "ox", "answer": "오픈뱅킹" },
-      { "appId": "kb", "missionId": "starquiz", "answer": "확증편향" },
-      { "appId": "kakao", "missionId": "quiz", "answer": "OX O · 이모지 꽃등심" },
-      { "appId": "bitbunny", "missionId": "quiz", "answer": "세이프가드 · OX X" },
+      { "appId": "shinhan", "missionId": "quiz", "answer": "결제금액의 1% 포인트 적립" },
+      { "appId": "shinhan", "missionId": "solquiz", "answer": "닛폰햄 파이터스" },
+      { "appId": "shinhan", "missionId": "roulette", "answer": "2만P" },
+      { "appId": "shinhan", "missionId": "quizpang", "answer": "2만P" },
+      { "appId": "solpay", "missionId": "ox", "answer": "2만P" },
+      { "appId": "kb", "missionId": "starquiz", "answer": "휴머노이드" },
+      { "appId": "kakao", "missionId": "quiz", "answer": "OX X · 이모지 플랫폼" },
+      { "appId": "bitbunny", "missionId": "quiz", "answer": "기펜재 · OX O" },
       { "appId": "moneywalk", "missionId": "quiz", "answer": "O" },
-      { "appId": "hpoint", "missionId": "quizwalk", "answer": "70%" },
-      { "appId": "naverpay", "missionId": "branddraw", "answer": "요기요·CGV·유니클로·모바일티머니", "label": "브랜드" }
+      { "appId": "hpoint", "missionId": "quizwalk", "answer": "18,000원" }
     ]
   }
 }
