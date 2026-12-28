@@ -6,6 +6,7 @@
     {
       "appId": "hana",
       "missionId": "roulette",
+      "hidden": true,
       "universal": null,
       "web": null,
       "universalVerified": false,
