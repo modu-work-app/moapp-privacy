@@ -344,6 +344,11 @@
         "appId": "hpoint",
         "missionId": "quizwalk",
         "answer": "골드베리딸기"
+      },
+      {
+        "appId": "yafitmove",
+        "missionId": "quiz",
+        "answer": "건강 X · 영어 X"
       }
     ]
   }
