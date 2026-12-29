@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
-  "lastVerifiedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
+  "lastVerifiedAt": "2026-12-29",
   "overrides": [
     {
       "appId": "hana",
@@ -298,42 +298,42 @@
     }
   ],
   "quizAnswers": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "items": [
       {
         "appId": "shinhan",
         "missionId": "quiz",
-        "answer": "결제금액의 1% 포인트 적립"
+        "answer": "O"
       },
       {
         "appId": "shinhan",
         "missionId": "solquiz",
-        "answer": "닛폰햄 파이터스"
+        "answer": "뉴욕 메츠"
       },
       {
         "appId": "shinhan",
         "missionId": "quizpang",
-        "answer": "2만P"
+        "answer": "해외 혜택"
       },
       {
         "appId": "solpay",
         "missionId": "ox",
-        "answer": "2만P"
+        "answer": "해외 혜택"
       },
       {
         "appId": "kb",
         "missionId": "starquiz",
-        "answer": "휴머노이드"
+        "answer": "노령연금"
       },
       {
         "appId": "kakao",
         "missionId": "quiz",
-        "answer": "OX X · 이모지 플랫폼"
+        "answer": "OX X · 이모지 반죽"
       },
       {
         "appId": "bitbunny",
         "missionId": "quiz",
-        "answer": "기펜재 · OX O"
+        "answer": "납입면제 · OX X"
       },
       {
         "appId": "moneywalk",
@@ -343,18 +343,7 @@
       {
         "appId": "hpoint",
         "missionId": "quizwalk",
-        "answer": "18,000원"
-      },
-      {
-        "appId": "cashslidestep",
-        "missionId": "quiz",
-        "answer": "여행"
-      },
-      {
-        "appId": "naverpay",
-        "missionId": "branddraw",
-        "answer": "CGV·유니클로·알리익스프레스·리디",
-        "label": "브랜드"
+        "answer": "골드베리딸기"
       }
     ]
   }
