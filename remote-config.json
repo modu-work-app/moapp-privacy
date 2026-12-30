@@ -347,6 +347,12 @@
         "appId": "hpoint",
         "missionId": "quizwalk",
         "answer": "15%"
+      },
+      {
+        "appId": "naverpay",
+        "missionId": "branddraw",
+        "answer": "CGV·유니클로·알리익스프레스·리디",
+        "label": "브랜드"
       }
     ]
   }
