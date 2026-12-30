@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
-  "lastVerifiedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
+  "lastVerifiedAt": "2026-12-30",
   "overrides": [
     {
       "appId": "hana",
@@ -49,13 +49,6 @@
       ],
       "lastVerifiedAt": "2026-12-27",
       "notice": "네이버페이 앱 혜택 탭으로 열려요 — 거기서 럭키볼 뽑기를 찾아 눌러주세요. 매일 낮 12시에 기본 럭키볼이 지급돼요."
-    },
-    {
-      "appId": "ssg",
-      "missionId": "roulette",
-      "universal": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000020298&domainSiteNo=6005",
-      "web": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000020298&domainSiteNo=6005",
-      "lastVerifiedAt": "2026-12-26"
     },
     {
       "appId": "toss",
