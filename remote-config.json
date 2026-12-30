@@ -291,7 +291,7 @@
     }
   ],
   "quizAnswers": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "items": [
       {
         "appId": "shinhan",
@@ -301,53 +301,37 @@
       {
         "appId": "shinhan",
         "missionId": "solquiz",
-        "answer": "뉴욕 메츠"
+        "answer": "27미터"
       },
       {
         "appId": "shinhan",
         "missionId": "quizpang",
-        "answer": "해외 혜택"
+        "answer": "반려동물 운세"
       },
       {
         "appId": "solpay",
         "missionId": "ox",
-        "answer": "해외 혜택"
+        "answer": "반려동물 운세"
       },
       {
         "appId": "kb",
         "missionId": "starquiz",
-        "answer": "노령연금"
+        "answer": "3"
       },
       {
         "appId": "kakao",
         "missionId": "quiz",
-        "answer": "OX X · 이모지 반죽"
+        "answer": "OX O · 이모지 급커브"
       },
       {
         "appId": "bitbunny",
         "missionId": "quiz",
-        "answer": "납입면제 · OX X"
-      },
-      {
-        "appId": "moneywalk",
-        "missionId": "quiz",
-        "answer": "O"
+        "answer": "손익분기점 · OX O"
       },
       {
         "appId": "hpoint",
         "missionId": "quizwalk",
-        "answer": "골드베리딸기"
-      },
-      {
-        "appId": "yafitmove",
-        "missionId": "quiz",
-        "answer": "건강 X · 영어 X"
-      },
-      {
-        "appId": "naverpay",
-        "missionId": "branddraw",
-        "answer": "CGV·유니클로·알리익스프레스·리디",
-        "label": "브랜드"
+        "answer": "15%"
       }
     ]
   }
