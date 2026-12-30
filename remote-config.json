@@ -329,6 +329,21 @@
         "answer": "손익분기점 · OX O"
       },
       {
+        "appId": "moneywalk",
+        "missionId": "quiz",
+        "answer": "X"
+      },
+      {
+        "appId": "cashslidestep",
+        "missionId": "quiz",
+        "answer": "눈사람"
+      },
+      {
+        "appId": "yafitmove",
+        "missionId": "quiz",
+        "answer": "건강 X · 영어 O"
+      },
+      {
         "appId": "hpoint",
         "missionId": "quizwalk",
         "answer": "15%"
