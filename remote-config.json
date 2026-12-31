@@ -38,7 +38,7 @@
         "naverpayapp://"
       ],
       "lastVerifiedAt": "2026-12-27",
-      "notice": "네이버페이 앱 혜택 탭으로 열려요 — 거기서 브랜드뽑기를 찾아 눌러주세요. 매일 오후 2시(14:00)에 열리고 브랜드를 골라 응모해요. (현재 브랜드: CGV · 유니클로 · 알리익스프레스 · 리디)"
+      "notice": "네이버페이 앱 혜택 탭으로 열려요 — 거기서 브랜드뽑기를 찾아 눌러주세요. 매일 오후 2시(14:00)에 열리고 브랜드를 골라 응모해요. (현재 브랜드: 올리브영 · GS샵 · 알리익스프레스 · 리디)"
     },
     {
       "appId": "naverpay",
@@ -321,7 +321,7 @@
       {
         "appId": "kakao",
         "missionId": "quiz",
-        "answer": "X · 수상"
+        "answer": "X · 수상 · 달러패권"
       },
       {
         "appId": "bitbunny",
@@ -339,9 +339,20 @@
         "answer": "방송 중 구매 고객 전원 5만 H.Point 적립"
       },
       {
+        "appId": "cashslidestep",
+        "missionId": "quiz",
+        "answer": "미니컵"
+      },
+      {
+        "appId": "naverpay",
+        "missionId": "click",
+        "label": "신규",
+        "answer": "12/31 이케아 코리아(15원)"
+      },
+      {
         "appId": "naverpay",
         "missionId": "branddraw",
-        "answer": "CGV·유니클로·알리익스프레스·리디",
+        "answer": "올리브영·GS샵·알리익스프레스·리디",
         "label": ""
       }
     ]
