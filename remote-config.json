@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
-  "lastVerifiedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
+  "lastVerifiedAt": "2026-12-31",
   "overrides": [
     {
       "appId": "hana",
@@ -291,62 +291,52 @@
     }
   ],
   "quizAnswers": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "items": [
       {
         "appId": "shinhan",
         "missionId": "quiz",
-        "answer": "O"
+        "answer": "과일 스매시"
       },
       {
         "appId": "shinhan",
         "missionId": "solquiz",
-        "answer": "27미터"
+        "answer": "대전 한화생명 볼파크"
       },
       {
         "appId": "shinhan",
         "missionId": "quizpang",
-        "answer": "반려동물 운세"
+        "answer": "카드 분실 및 피싱(금융) 피해"
       },
       {
         "appId": "solpay",
         "missionId": "ox",
-        "answer": "반려동물 운세"
+        "answer": "카드 분실 및 피싱(금융) 피해"
       },
       {
         "appId": "kb",
         "missionId": "starquiz",
-        "answer": "3"
+        "answer": "송구영신"
       },
       {
         "appId": "kakao",
         "missionId": "quiz",
-        "answer": "O · 급커브"
+        "answer": "X · 수상"
       },
       {
         "appId": "bitbunny",
         "missionId": "quiz",
-        "answer": "손익분기점 · OX O"
+        "answer": "청약철회권 · OX X"
       },
       {
         "appId": "moneywalk",
         "missionId": "quiz",
-        "answer": "X"
-      },
-      {
-        "appId": "cashslidestep",
-        "missionId": "quiz",
-        "answer": "눈사람"
-      },
-      {
-        "appId": "yafitmove",
-        "missionId": "quiz",
-        "answer": "건강 X · 영어 O"
+        "answer": "O"
       },
       {
         "appId": "hpoint",
         "missionId": "quizwalk",
-        "answer": "15%"
+        "answer": "방송 중 구매 고객 전원 5만 H.Point 적립"
       },
       {
         "appId": "naverpay",
