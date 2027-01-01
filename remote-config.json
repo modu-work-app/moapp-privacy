@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
-  "lastVerifiedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
+  "lastVerifiedAt": "2027-01-01",
   "overrides": [
     {
       "appId": "hana",
@@ -291,42 +291,42 @@
     }
   ],
   "quizAnswers": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "items": [
       {
         "appId": "shinhan",
         "missionId": "quiz",
-        "answer": "과일 스매시"
+        "answer": "SOLgit(솔깃)"
       },
       {
         "appId": "shinhan",
         "missionId": "solquiz",
-        "answer": "대전 한화생명 볼파크"
+        "answer": "투수"
       },
       {
         "appId": "shinhan",
         "missionId": "quizpang",
-        "answer": "카드 분실 및 피싱(금융) 피해"
+        "answer": "bhc"
       },
       {
         "appId": "solpay",
         "missionId": "ox",
-        "answer": "카드 분실 및 피싱(금융) 피해"
+        "answer": "bhc"
       },
       {
         "appId": "kb",
         "missionId": "starquiz",
-        "answer": "송구영신"
+        "answer": "119일"
       },
       {
         "appId": "kakao",
         "missionId": "quiz",
-        "answer": "X · 08시 수상 · 12시 달러패권"
+        "answer": "O · 08시 외환"
       },
       {
         "appId": "bitbunny",
         "missionId": "quiz",
-        "answer": "청약철회권 · OX X"
+        "answer": "대환대출 · OX O"
       },
       {
         "appId": "moneywalk",
@@ -336,18 +336,13 @@
       {
         "appId": "hpoint",
         "missionId": "quizwalk",
-        "answer": "방송 중 구매 고객 전원 5만 H.Point 적립"
-      },
-      {
-        "appId": "cashslidestep",
-        "missionId": "quiz",
-        "answer": "미니컵"
+        "answer": "메가커피 아메리카노 랜덤 증정"
       },
       {
         "appId": "naverpay",
         "missionId": "click",
         "label": "신규",
-        "answer": "12/31 이케아 코리아(15원)"
+        "answer": "01/01 네이버 버드(15원)·미래에셋증권·한국투자증권(2원)"
       },
       {
         "appId": "naverpay",
