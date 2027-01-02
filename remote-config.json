@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
-  "lastVerifiedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
+  "lastVerifiedAt": "2027-01-02",
   "overrides": [
     {
       "appId": "hana",
@@ -291,58 +291,58 @@
     }
   ],
   "quizAnswers": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "items": [
       {
         "appId": "shinhan",
         "missionId": "quiz",
-        "answer": "SOLgit(솔깃)"
+        "answer": "X"
       },
       {
         "appId": "shinhan",
         "missionId": "solquiz",
-        "answer": "투수"
+        "answer": "양"
       },
       {
         "appId": "shinhan",
         "missionId": "quizpang",
-        "answer": "bhc"
+        "answer": "5천원"
       },
       {
         "appId": "solpay",
         "missionId": "ox",
-        "answer": "bhc"
+        "answer": "5천원"
       },
       {
         "appId": "kb",
         "missionId": "starquiz",
-        "answer": "119일"
+        "answer": "18"
       },
       {
         "appId": "kakao",
         "missionId": "quiz",
-        "answer": "O · 08시 외환 · 12시 조경"
+        "answer": "O · 08시 변동금리"
       },
       {
         "appId": "bitbunny",
         "missionId": "quiz",
-        "answer": "대환대출 · OX O"
+        "answer": "양적완화 · OX X"
       },
       {
         "appId": "moneywalk",
         "missionId": "quiz",
-        "answer": "O"
+        "answer": "X"
       },
       {
         "appId": "hpoint",
         "missionId": "quizwalk",
-        "answer": "메가커피 아메리카노 랜덤 증정"
+        "answer": "농심 멸치칼국수"
       },
       {
         "appId": "naverpay",
         "missionId": "click",
         "label": "신규",
-        "answer": "01/01 네이버 버드(15원)·미래에셋증권·한국투자증권(2원)"
+        "answer": "01/02 KB손해보험 다이렉트(15원)"
       },
       {
         "appId": "naverpay",
